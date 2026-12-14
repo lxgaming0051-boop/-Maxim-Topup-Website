@@ -1,0 +1,14 @@
+
+{
+  "name": "maxim-topup",
+  "version": "1.0.0",
+  "description": "Maxim Topup Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}
